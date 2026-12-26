@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the buho package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: buho\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2025-04-29 17:33+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -108,12 +109,12 @@ msgstr "Dzēst"
 #: src/views/notes/NotesView.qml:704
 #, kde-format
 msgid "UnFav"
-msgstr "Nav iecienīta"
+msgstr "Noņemt no iecienītajām"
 
 #: src/views/notes/NotesView.qml:704 src/widgets/SettingsDialog.qml:154
 #, kde-format
 msgid "Fav"
-msgstr "Iecienīta"
+msgstr "Atzīmēt kā iecienītu"
 
 #: src/views/notes/NotesView.qml:725
 #, kde-format
@@ -123,7 +124,7 @@ msgstr "Kopēt"
 #: src/views/notes/NotesView.qml:735
 #, kde-format
 msgid "Share"
-msgstr "Dalīties"
+msgstr "Kopīgot"
 
 #: src/views/notes/NotesView.qml:746
 #, kde-format
