@@ -181,7 +181,7 @@ msgstr "拼写检查"
 #: src/widgets/SettingsDialog.qml:42
 #, kde-format
 msgid "Check spelling and give suggestions."
-msgstr ""
+msgstr "检查拼写并提出建议。"
 
 #: src/widgets/SettingsDialog.qml:53
 #, kde-format
@@ -216,7 +216,7 @@ msgstr "显示行号到笔记左侧。"
 #: src/widgets/SettingsDialog.qml:92
 #, kde-format
 msgid "Font family and size."
-msgstr ""
+msgstr "字体族和大小。"
 
 #: src/widgets/SettingsDialog.qml:105
 #, kde-format
@@ -231,7 +231,7 @@ msgstr "自动同步"
 #: src/widgets/SettingsDialog.qml:111
 #, kde-format
 msgid "Sync notes on start up."
-msgstr ""
+msgstr "启动时同步备注。"
 
 #: src/widgets/SettingsDialog.qml:124
 #, kde-format
@@ -241,7 +241,7 @@ msgstr "排序"
 #: src/widgets/SettingsDialog.qml:129
 #, kde-format
 msgid "Sort by"
-msgstr ""
+msgstr "排序方式"
 
 #: src/widgets/SettingsDialog.qml:130
 #, kde-format
@@ -261,7 +261,7 @@ msgstr "日期"
 #: src/widgets/SettingsDialog.qml:163
 #, kde-format
 msgid "Sort Order"
-msgstr ""
+msgstr "排序顺序"
 
 #: src/widgets/SettingsDialog.qml:164
 #, kde-format
